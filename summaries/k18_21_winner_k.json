@@ -86,31 +86,31 @@
    "winner_is_conservative": true,
    "n": 248,
    "K_winner": {
-    "pooled": 1.1978,
-    "lo": 1.1448,
-    "hi": 1.2533,
-    "mean": 1.2808,
-    "median": 1.2783,
+    "pooled": 1.201,
+    "lo": 1.1473,
+    "hi": 1.2572,
+    "mean": 1.2768,
+    "median": 1.2779,
     "n_above1": 223
    },
    "K_conservative": {
-    "pooled": 1.1978,
-    "mean": 1.2808,
-    "median": 1.2783
+    "pooled": 1.201,
+    "mean": 1.2768,
+    "median": 1.2779
    },
    "accounting": {
-    "two_candidate_votes": 32315333,
-    "unclassified_share_pct": 5.04,
-    "margin_classified": 77105,
-    "margin_unclassified": 150532,
-    "margin_total": 227637,
-    "margin_total_pct": 0.7,
-    "margin_if_K1": 81193,
-    "margin_if_K1_pct": 0.25,
-    "change_due_to_K": 146444,
+    "two_candidate_votes": 32439161,
+    "unclassified_share_pct": 5.02,
+    "margin_classified": 80412,
+    "margin_unclassified": 152945,
+    "margin_total": 233357,
+    "margin_total_pct": 0.72,
+    "margin_if_K1": 84663,
+    "margin_if_K1_pct": 0.26,
+    "change_due_to_K": 148694,
     "winner_leads_classified": true,
     "winner_leads_if_K1": true,
-    "K_at_zero_margin": 0.90496
+    "K_at_zero_margin": 0.90118
    }
   },
   {

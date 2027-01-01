@@ -25,10 +25,10 @@ K and OR are the same formula. The value changes because of the **aggregation me
 |---|---|---|---|---|---|---|
 | 18th | data18 (249) | **1.479** | 1.467 | 1.381 | 1.166 | 1.154 |
 | 19th | data19 (249) | **1.600** | 1.619 | 1.606 | 1.278 | 1.315 |
-| 20th | data20 (248, Jecheon excluded) | **1.281** | 1.278 | 1.198 | 1.091 | 1.090 |
+| 20th | data20 (248, Jecheon excluded) | **1.277** | 1.278 | 1.201 | 1.090 | 1.091 |
 | 21st | data21 (248) | **1.315** | 1.335 | 1.230 | 1.115 | 1.113 |
 
-For the 20th, Jecheon was excluded from all calculations because the two candidates' classified sum equals total votes (87,091) and does not match the official result. Including Jecheon, the 20th district-mean K is 1.285.
+For the 20th, Jecheon was excluded from all calculations because the two candidates' classified sum equals total votes (87,091) and does not match the official result. Including Jecheon, the 20th district-mean K is 1.281.
 
 The 18th's district mean (1.479) exceeds its pooled value (1.381) for two reasons.
 - **Weighting:** the mean counts all 249 districts equally. Weighting by recheck-ballot count gives 1.445.
@@ -43,7 +43,7 @@ The 18th's district mean (1.479) exceeds its pooled value (1.381) for two reason
 |---|---|---|---|---|---|---|---|---|
 | 18th (2012) | Park Geun-hye | Park Geun-hye | 249 | 0.042 + 1.062·R1 | 0.982 | 1.479 | 1.38 [1.33, 1.44] | 1.154 |
 | 19th (2017) | Hong Joon-pyo | Moon Jae-in | 249 | 0.053 + 1.112·R1 | 0.970 | 1.600 | 1.61 [1.56, 1.65] | 1.315 |
-| 20th (2022, corrected) | Yoon Suk-yeol | Yoon Suk-yeol | 248 | −0.002 + 1.107·R1 | 0.985 | 1.281 | 1.20 [1.14, 1.25] | 1.090 |
+| 20th (2022, corrected) | Yoon Suk-yeol | Yoon Suk-yeol | 248 | −0.002 + 1.107·R1 | 0.985 | 1.277 | 1.20 [1.15, 1.26] | 1.091 |
 | 21st (2025) | Kim Moon-soo | Lee Jae-myung | 252 | 0.004 + 1.117·R1 | 0.982 | 1.315 | 1.23 [1.19, 1.27] | 1.113 |
 
 Difference tests against the 20th (HC3):
@@ -51,19 +51,19 @@ Difference tests against the 20th (HC3):
 | Election | Slope diff | Level diff at R1 = 0.5 |
 |---|---|---|
 | 18th | −0.045 (p < 0.001) | +0.022 (p < 0.001) |
-| 19th | +0.005 (p = 0.79) | +0.057 (p < 0.001) |
+| 19th | +0.004 (p = 0.79) | +0.057 (p < 0.001) |
 | 21st | +0.010 (p = 0.40) | +0.011 (p < 0.001) |
 
 - The 19th, 20th and 21st share the same slope (~1.11) and differ only in level.
 - The 18th has a lower slope (1.06) but a larger intercept, so its whole line sits above the 20th/21st.
-- Province-level log OR correlations are 0.93 (19th–20th) and 0.88 (20th–21st), but the 18th is lower at 0.52–0.73 with the other elections.
+- Province-level log OR correlations are 0.94 (19th–20th) and 0.88 (20th–21st), but the 18th is lower at 0.52–0.73 with the other elections.
 - In the 18th the Honam region also has high OR (Jeonnam 1.36, Jeonbuk 1.34, Gwangju 1.40); in the 20th/21st Honam is about 1.0. The 18th had a larger region-independent component leaning conservative.
 
 ## 3. Characteristics by election
 
 ![18th fit diagnostics](/analysis/k18_fit_diagnostics.png)
 
-- **Curvature:** the quadratic term is −0.369 (t −13.0) for the 18th, −0.619 (t −19.4) for the 19th, −0.265 for the 20th and −0.247 for the 21st. It is curvature from proportions bounded in 0–1, and it is strongest in the 19th.
+- **Curvature:** the quadratic term is −0.369 (t −13.0) for the 18th, −0.619 (t −19.4) for the 19th, −0.277 for the 20th and −0.247 for the 21st. It is curvature from proportions bounded in 0–1, and it is strongest in the 19th.
 - **Recurring outliers:** districts with high R1 or in the Gangnam area — Gangnam-gu (18th K 0.99, 21st 0.97), Gunwi-gun, Seongju-gun — sit below the fit line in all four elections.
 - **18th K near 1.5:** these are Honam values (Suncheon 1.497, Jeonju Wansan 1.476, Yeosu 1.446). Park Geun-hye's classified share there is low (0.07–0.12), so the same skew yields a large K. The 18th K is 1.479 (district mean), 1.381 (pooled).
 
@@ -94,13 +94,13 @@ Difference tests against the 20th (HC3):
 - K by candidate (vs Moon Jae-in, pooled) is Hong Joon-pyo 1.61, Ahn Cheol-soo 1.23, Yoo Seung-min 0.92, Sim Sang-jung 0.74, and other candidates 2.56.
   - Even among conservative candidates, Yoo Seung-min has K < 1.
   - The skew fits voters' marking habits better than ideology. The data is aggregated by district, so individual behavior cannot be observed.
-- All 130,598 invalid ballots fall into the unclassified pile (9.6% of unclassified).
+- All 130,616 invalid ballots fall into the unclassified pile (9.6% of unclassified).
 
 **20th (pe20res: NEC FOI tally sheets entered into Excel)**
-- Compared 249 districts against the official final tally (province sheets in 20thKelection.xlsx). Classified + unclassified match exactly in 130 districts and within 0.5% in 100.
+- Compared 249 districts against the official final tally (province sheets in 20thKelection.xlsx). Classified + unclassified matched exactly in 130 districts. On 2027-01-01, 103 more were corrected from the original tally sheets, so 233 now match (`analysis/data_fix_2027_01/`).
 - For Osan, the classified column held the final tally, so classified was restored as final − unclassified.
-- For Jecheon, the two candidates' classified sum (87,091) equals total votes and cannot be recovered, so it was excluded from all calculations. The 20th district-mean K changes from 1.285 to 1.281.
-- The other 18 districts differ by more than 0.5%, apparently from manual-entry error (Pohang Nam-gu up to 50%, Yeongam, Gwangsan-gu, Ulju-gun, Dobong-gu, Asan, etc.). Excluding these 18, the K mean is 1.279 and the fit is unchanged at −0.002 + 1.106·R1.
+- For Jecheon, the two candidates' classified sum (87,091) equals total votes and cannot be recovered, so it was excluded from all calculations. The 20th district-mean K changes from 1.281 to 1.277.
+- The remaining 16 districts were left as they are because their original sheets are missing in whole or in part. Apart from Ulsan Nam-gu, whose out-of-district early sheet is missing, and Jecheon, all are within 0.5%. Excluding these 16, pooled K is 1.199 and the district mean is 1.278.
 - In the 20elec_old sheet of 20thKelection.xlsx, the unclassified columns (L2·Y2·S2·U2) match the 19th data19 unclassified values in 247 of 250 districts. The 19th values appear to have been copied, and they were not used in this analysis.
 
 ## 5. K normality (18th–21st)
@@ -115,25 +115,25 @@ Difference tests against the 20th (HC3):
 | 18th log K | 251 | 0.383 | 0.383 | −0.04 | 0.24 | 0.66 | 0.41 | **Normal** |
 | 19th Hong/Moon | 250 | 1.600 | 1.620 | −0.27 | 0.66 | 0.020 | 1.07 | Reject |
 | 19th log K | 250 | 0.459 | 0.482 | −0.87 | 1.39 | < 0.001 | 3.16 | Reject |
-| 20th Yoon/Lee | 248 | 1.281 | 1.278 | 0.65 | 2.89 | < 0.001 | 0.86 | Reject |
-| 20th log K | 248 | 0.234 | 0.246 | −0.09 | 0.32 | 0.001 | 1.48 | Reject |
+| 20th Yoon/Lee | 248 | 1.277 | 1.278 | −0.03 | −0.50 | 0.017 | 1.23 | Reject |
+| 20th log K | 248 | 0.231 | 0.245 | −0.37 | −0.48 | < 0.001 | 2.10 | Reject |
 | 21st Kim/Lee | 252 | 1.315 | 1.335 | −0.12 | −0.45 | 0.053 | 1.19 | Borderline |
 | 21st log K | 252 | 0.260 | 0.289 | −0.50 | −0.20 | < 0.001 | 2.40 | Reject |
 
 | | 18th | 19th | 20th | 21st |
 |---|---|---|---|---|
-| Std. value SD (exp. 1) | 3.72 | 2.81 | 4.93 | 3.51 |
+| Std. value SD (exp. 1) | 3.72 | 2.81 | 4.94 | 3.51 |
 | I² | 93% | 87% | 96% | 92% |
-| log K–R1 corr. | 0.43 | 0.44 | 0.71 | 0.68 |
+| log K–R1 corr. | 0.43 | 0.44 | 0.73 | 0.68 |
 | Districts K < 1 | 2 | 2 | 25 | 20 |
 
 - The 18th's K fits a log-normal distribution. The 19th and 20th are rejected; the 21st is borderline (Shapiro-Wilk and D'Agostino accept it, only Anderson-Darling rejects).
-- The 20th has outliers at both tails (Yeongdeok 2.48, Ulleung 1.92, Osan 1.79 / Jangheung 0.80).
+- The extremes of the 20th are Ulleung 1.92, Osan 1.79 / Jangheung 0.80.
 - In all four elections, 87–96% of the spread in K is real regional variation. In the 20th/21st, K moves more strongly with R1.
 
 **Why test normality**
 1. Choosing a test: t-tests, confidence intervals and regression p-values assume roughly normal data. With a K mean of 1.28–1.60 and very few districts below 1, a small departure from normality does not change the "K > 1" conclusion.
-2. Finding outliers: you need the distribution's shape to judge whether a value like Yeongdeok's 2.48 is chance.
+2. Finding outliers: you need the distribution's shape to judge whether a value like Ulleung 1.92 is chance.
 3. One cause or many: if a single cause acted on every region by the same amount, K would scatter only by sampling error. The actual spread is 3–5x sampling error and moves with R1.
 4. Normality is not evidence of fraud, and non-normality is not evidence of legitimacy. What separates causes is the relationship between K and other variables.
 
