@@ -22,6 +22,9 @@ The files are organized into the following directories:
 - **Final Report**: `election_analysis_report.md` provides a detailed breakdown of trends across the four election cycles.
 - **New Presentation**: `18__21.pptx` and `18__21.pdf` summarize the findings in a professional format.
 
+### Data Corrections
+- **2027-01-01**: values in `corrected_data/` that did not match the official results were corrected from original records (19th Bonghwa-gun, 103 districts of the 20th, 21st Ulleung-gun). The mismatches were found by [k18-21-kvalue-verification](https://github.com/kimmyungrae80/k18-21-kvalue-verification). The 20th pooled K changes from 1.198 to 1.201, and 16 districts of the 20th still do not match. Details: [`analysis/data_fix_2027_01/`](analysis/data_fix_2027_01/README.md).
+
 ### Audit Reports
 - **Excel Audit**: `excel_audit_report.md` details the checks performed on the spreadsheet.
 - **Presentation Audit**: `presentation_audit_report.md` identifies formatting and layout improvements for the original presentation.

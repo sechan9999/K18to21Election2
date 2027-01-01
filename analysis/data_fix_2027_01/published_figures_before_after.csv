@@ -1,0 +1,165 @@
+지표,이전,새값,파일 안 위치
+elections.20대.fit.intercept,-0.0021,-0.0023,summaries/k18_21_comparison.json
+elections.20대.fit.slope,1.1072,1.1073,summaries/k18_21_comparison.json
+elections.20대.fit.slope_se,0.0087,0.0088,summaries/k18_21_comparison.json
+elections.20대.fit.at_half,0.5515,0.5513,summaries/k18_21_comparison.json
+elections.20대.fit.quad,-0.265,-0.277,summaries/k18_21_comparison.json
+elections.20대.fit.quad_t,-7.57,-8.01,summaries/k18_21_comparison.json
+elections.20대.fit.quad_r2,0.9877,0.988,summaries/k18_21_comparison.json
+elections.20대.fit.skew,0.078,0.112,summaries/k18_21_comparison.json
+elections.20대.fit.kurt,0.38,0.372,summaries/k18_21_comparison.json
+elections.20대.fit.shapiro_p,0.0266,0.0131,summaries/k18_21_comparison.json
+elections.20대.national.OR,1.1978,1.201,summaries/k18_21_comparison.json
+elections.20대.national.lo,1.1448,1.1473,summaries/k18_21_comparison.json
+elections.20대.national.hi,1.2533,1.2572,summaries/k18_21_comparison.json
+elections.20대.national.K,1.0898,1.0911,summaries/k18_21_comparison.json
+elections.20대.national.R2,0.5463,0.547,summaries/k18_21_comparison.json
+elections.20대.k_defs.K_sheet_mean,1.2808,1.2768,summaries/k18_21_comparison.json
+elections.20대.k_defs.K_sheet_median,1.2783,1.2779,summaries/k18_21_comparison.json
+elections.20대.k_defs.OR_pooled,1.1978,1.201,summaries/k18_21_comparison.json
+elections.20대.k_defs.Kshare_mean,1.0905,1.0896,summaries/k18_21_comparison.json
+elections.20대.k_defs.Kshare_pooled,1.0898,1.0911,summaries/k18_21_comparison.json
+tests_vs_20.18대.slope_diff,-0.0449,-0.045,summaries/k18_21_comparison.json
+tests_vs_20.18대.level_diff_at_half,0.0216,0.0218,summaries/k18_21_comparison.json
+tests_vs_20.19대.slope_p,0.7881,0.791,summaries/k18_21_comparison.json
+tests_vs_20.19대.level_diff_at_half,0.0573,0.0575,summaries/k18_21_comparison.json
+tests_vs_20.21대.slope_diff,0.0096,0.0095,summaries/k18_21_comparison.json
+tests_vs_20.21대.slope_p,0.3989,0.4025,summaries/k18_21_comparison.json
+tests_vs_20.21대.level_diff_at_half,0.0108,0.0109,summaries/k18_21_comparison.json
+tests_vs_20.21대.level_p,4.2e-05,3.2e-05,summaries/k18_21_comparison.json
+provinces.전라남도.20대.OR,0.9561,0.9518,summaries/k18_21_comparison.json
+provinces.전라남도.20대.lo,0.9171,0.9119,summaries/k18_21_comparison.json
+provinces.전라남도.20대.hi,0.9968,0.9935,summaries/k18_21_comparison.json
+provinces.전라남도.20대.K,0.9611,0.9573,summaries/k18_21_comparison.json
+provinces.전북특별자치도.20대.OR,1.0338,1.0232,summaries/k18_21_comparison.json
+provinces.전북특별자치도.20대.lo,0.9756,0.9706,summaries/k18_21_comparison.json
+provinces.전북특별자치도.20대.hi,1.0955,1.0786,summaries/k18_21_comparison.json
+provinces.전북특별자치도.20대.K,1.0287,1.0197,summaries/k18_21_comparison.json
+provinces.서울특별시.20대.OR,1.0889,1.0902,summaries/k18_21_comparison.json
+provinces.서울특별시.20대.lo,1.0391,1.0403,summaries/k18_21_comparison.json
+provinces.서울특별시.20대.hi,1.141,1.1424,summaries/k18_21_comparison.json
+provinces.서울특별시.20대.K,1.0404,1.041,summaries/k18_21_comparison.json
+provinces.광주광역시.20대.OR,1.0603,1.0547,summaries/k18_21_comparison.json
+provinces.광주광역시.20대.lo,0.9743,0.9719,summaries/k18_21_comparison.json
+provinces.광주광역시.20대.hi,1.1538,1.1445,summaries/k18_21_comparison.json
+provinces.광주광역시.20대.K,1.0521,1.0472,summaries/k18_21_comparison.json
+provinces.경기도.20대.OR,1.2728,1.2726,summaries/k18_21_comparison.json
+provinces.경기도.20대.lo,1.225,1.2245,summaries/k18_21_comparison.json
+provinces.경기도.20대.K,1.1283,1.1281,summaries/k18_21_comparison.json
+provinces.인천광역시.20대.OR,1.2279,1.2299,summaries/k18_21_comparison.json
+provinces.인천광역시.20대.lo,1.1418,1.1401,summaries/k18_21_comparison.json
+provinces.인천광역시.20대.hi,1.3204,1.3269,summaries/k18_21_comparison.json
+provinces.인천광역시.20대.K,1.1049,1.1058,summaries/k18_21_comparison.json
+provinces.충청남도.20대.OR,1.4108,1.4137,summaries/k18_21_comparison.json
+provinces.충청남도.20대.lo,1.3381,1.3403,summaries/k18_21_comparison.json
+provinces.충청남도.20대.hi,1.4874,1.4912,summaries/k18_21_comparison.json
+provinces.충청남도.20대.K,1.1638,1.165,summaries/k18_21_comparison.json
+provinces.충청북도.20대.OR,1.4125,1.4155,summaries/k18_21_comparison.json
+provinces.충청북도.20대.lo,1.3394,1.3415,summaries/k18_21_comparison.json
+provinces.충청북도.20대.hi,1.4897,1.4935,summaries/k18_21_comparison.json
+provinces.충청북도.20대.K,1.163,1.1639,summaries/k18_21_comparison.json
+provinces.강원특별자치도.20대.OR,1.4745,1.4761,summaries/k18_21_comparison.json
+provinces.강원특별자치도.20대.lo,1.3985,1.4005,summaries/k18_21_comparison.json
+provinces.강원특별자치도.20대.hi,1.5547,1.5557,summaries/k18_21_comparison.json
+provinces.강원특별자치도.20대.K,1.1657,1.1662,summaries/k18_21_comparison.json
+provinces.대구광역시.20대.OR,1.3845,1.3864,summaries/k18_21_comparison.json
+provinces.대구광역시.20대.lo,1.266,1.2699,summaries/k18_21_comparison.json
+provinces.대구광역시.20대.hi,1.5142,1.5137,summaries/k18_21_comparison.json
+provinces.대구광역시.20대.K,1.0668,1.067,summaries/k18_21_comparison.json
+provinces.대전광역시.20대.OR,1.2812,1.2912,summaries/k18_21_comparison.json
+provinces.대전광역시.20대.lo,1.0874,1.114,summaries/k18_21_comparison.json
+provinces.대전광역시.20대.hi,1.5095,1.4966,summaries/k18_21_comparison.json
+provinces.대전광역시.20대.K,1.1196,1.1234,summaries/k18_21_comparison.json
+provinces.울산광역시.20대.OR,1.4025,1.4014,summaries/k18_21_comparison.json
+provinces.울산광역시.20대.lo,1.2348,1.2303,summaries/k18_21_comparison.json
+provinces.울산광역시.20대.hi,1.5929,1.5962,summaries/k18_21_comparison.json
+provinces.울산광역시.20대.K,1.1418,1.1415,summaries/k18_21_comparison.json
+provinces.경상남도.20대.OR,1.4728,1.4723,summaries/k18_21_comparison.json
+provinces.경상남도.20대.lo,1.3964,1.3955,summaries/k18_21_comparison.json
+provinces.경상남도.20대.hi,1.5534,1.5533,summaries/k18_21_comparison.json
+provinces.경상남도.20대.K,1.1456,1.1455,summaries/k18_21_comparison.json
+provinces.경상북도.20대.OR,1.4996,1.5065,summaries/k18_21_comparison.json
+provinces.경상북도.20대.lo,1.4518,1.4677,summaries/k18_21_comparison.json
+provinces.경상북도.20대.hi,1.549,1.5464,summaries/k18_21_comparison.json
+provinces.경상북도.20대.K,1.0909,1.0924,summaries/k18_21_comparison.json
+province_log_or_corr.19대-20대,0.93,0.94,summaries/k18_21_comparison.json
+normality.tests.20대 윤석열/이재명.mean,1.2808,1.2768,summaries/k18_21_comparison.json
+normality.tests.20대 윤석열/이재명.median,1.2783,1.2779,summaries/k18_21_comparison.json
+normality.tests.20대 윤석열/이재명.sd,0.2143,0.2025,summaries/k18_21_comparison.json
+normality.tests.20대 윤석열/이재명.skew,0.65,-0.028,summaries/k18_21_comparison.json
+normality.tests.20대 윤석열/이재명.kurt,2.888,-0.497,summaries/k18_21_comparison.json
+normality.tests.20대 윤석열/이재명.sw_p,1.93e-06,0.0165,summaries/k18_21_comparison.json
+normality.tests.20대 윤석열/이재명.dag_p,7.15e-09,0.145,summaries/k18_21_comparison.json
+normality.tests.20대 윤석열/이재명.ad,0.858,1.225,summaries/k18_21_comparison.json
+normality.tests.log 20대 윤석열/이재명.mean,0.2337,0.2314,summaries/k18_21_comparison.json
+normality.tests.log 20대 윤석열/이재명.median,0.2455,0.2452,summaries/k18_21_comparison.json
+normality.tests.log 20대 윤석열/이재명.sd,0.1666,0.1631,summaries/k18_21_comparison.json
+normality.tests.log 20대 윤석열/이재명.skew,-0.086,-0.371,summaries/k18_21_comparison.json
+normality.tests.log 20대 윤석열/이재명.kurt,0.318,-0.482,summaries/k18_21_comparison.json
+normality.tests.log 20대 윤석열/이재명.sw_p,0.00127,0.00048,summaries/k18_21_comparison.json
+normality.tests.log 20대 윤석열/이재명.dag_p,0.44,0.0103,summaries/k18_21_comparison.json
+normality.tests.log 20대 윤석열/이재명.ad,1.483,2.098,summaries/k18_21_comparison.json
+normality.heterogeneity.20대 윤석열/이재명.z_sd,4.93,4.94,summaries/k18_21_comparison.json
+normality.heterogeneity.20대 윤석열/이재명.Q,6012.9,6040.6,summaries/k18_21_comparison.json
+normality.heterogeneity.20대 윤석열/이재명.r_R1,0.71,0.73,summaries/k18_21_comparison.json
+candidates_all.mechanism.urate.20대.r,0.76,0.77,summaries/k18_21_comparison.json
+candidates19.invalid.total,130598,130616,summaries/k18_21_comparison.json
+candidates19.rows.기타 후보.K_pooled,2.5637,2.5636,summaries/k18_21_comparison.json
+regression.20대_보정_선형.params.Intercept,-0.0021,-0.0023,summaries/k21_classified_recheck.json
+regression.20대_보정_선형.params.R_1,1.1072,1.1073,summaries/k21_classified_recheck.json
+regression.20대_보정_선형.se.R_1,0.0087,0.0088,summaries/k21_classified_recheck.json
+regression.20대_보정_선형.skew,0.078,0.112,summaries/k21_classified_recheck.json
+regression.20대_보정_선형.kurt,0.38,0.372,summaries/k21_classified_recheck.json
+regression.20대_보정_선형.shapiro_p,0.0266,0.0131,summaries/k21_classified_recheck.json
+regression.20대21대_비교.slope_diff,0.0096,0.0095,summaries/k21_classified_recheck.json
+regression.20대21대_비교.slope_p,0.3989,0.4025,summaries/k21_classified_recheck.json
+regression.20대21대_비교.level_diff_at_R1_0_5,0.0108,0.0109,summaries/k21_classified_recheck.json
+regression.20대21대_비교.level_p,4.2e-05,3.2e-05,summaries/k21_classified_recheck.json
+k21.provinces.전라남도.OR20.OR,0.9561,0.9518,summaries/k21_classified_recheck.json
+k21.provinces.전라남도.OR20.lo,0.9171,0.9119,summaries/k21_classified_recheck.json
+k21.provinces.전라남도.OR20.hi,0.9968,0.9935,summaries/k21_classified_recheck.json
+k21.provinces.전북특별자치도.OR20.OR,1.0338,1.0232,summaries/k21_classified_recheck.json
+k21.provinces.전북특별자치도.OR20.lo,0.9756,0.9706,summaries/k21_classified_recheck.json
+k21.provinces.전북특별자치도.OR20.hi,1.0955,1.0786,summaries/k21_classified_recheck.json
+k21.provinces.서울특별시.OR20.OR,1.0889,1.0902,summaries/k21_classified_recheck.json
+k21.provinces.서울특별시.OR20.lo,1.0391,1.0403,summaries/k21_classified_recheck.json
+k21.provinces.서울특별시.OR20.hi,1.141,1.1424,summaries/k21_classified_recheck.json
+k21.provinces.광주광역시.OR20.OR,1.0603,1.0547,summaries/k21_classified_recheck.json
+k21.provinces.광주광역시.OR20.lo,0.9743,0.9719,summaries/k21_classified_recheck.json
+k21.provinces.광주광역시.OR20.hi,1.1538,1.1445,summaries/k21_classified_recheck.json
+k21.provinces.경기도.OR20.OR,1.2728,1.2726,summaries/k21_classified_recheck.json
+k21.provinces.경기도.OR20.lo,1.225,1.2245,summaries/k21_classified_recheck.json
+k21.provinces.인천광역시.OR20.OR,1.2279,1.2299,summaries/k21_classified_recheck.json
+k21.provinces.인천광역시.OR20.lo,1.1418,1.1401,summaries/k21_classified_recheck.json
+k21.provinces.인천광역시.OR20.hi,1.3204,1.3269,summaries/k21_classified_recheck.json
+k21.provinces.충청남도.OR20.OR,1.4108,1.4137,summaries/k21_classified_recheck.json
+k21.provinces.충청남도.OR20.lo,1.3381,1.3403,summaries/k21_classified_recheck.json
+k21.provinces.충청남도.OR20.hi,1.4874,1.4912,summaries/k21_classified_recheck.json
+k21.provinces.충청북도.OR20.OR,1.4125,1.4155,summaries/k21_classified_recheck.json
+k21.provinces.충청북도.OR20.lo,1.3394,1.3415,summaries/k21_classified_recheck.json
+k21.provinces.충청북도.OR20.hi,1.4897,1.4935,summaries/k21_classified_recheck.json
+k21.provinces.강원특별자치도.OR20.OR,1.4745,1.4761,summaries/k21_classified_recheck.json
+k21.provinces.강원특별자치도.OR20.lo,1.3985,1.4005,summaries/k21_classified_recheck.json
+k21.provinces.강원특별자치도.OR20.hi,1.5547,1.5557,summaries/k21_classified_recheck.json
+k21.provinces.대구광역시.OR20.OR,1.3845,1.3864,summaries/k21_classified_recheck.json
+k21.provinces.대구광역시.OR20.lo,1.266,1.2699,summaries/k21_classified_recheck.json
+k21.provinces.대구광역시.OR20.hi,1.5142,1.5137,summaries/k21_classified_recheck.json
+k21.provinces.대전광역시.OR20.OR,1.2812,1.2912,summaries/k21_classified_recheck.json
+k21.provinces.대전광역시.OR20.lo,1.0874,1.114,summaries/k21_classified_recheck.json
+k21.provinces.대전광역시.OR20.hi,1.5095,1.4966,summaries/k21_classified_recheck.json
+k21.provinces.울산광역시.OR20.OR,1.4025,1.4014,summaries/k21_classified_recheck.json
+k21.provinces.울산광역시.OR20.lo,1.2348,1.2303,summaries/k21_classified_recheck.json
+k21.provinces.울산광역시.OR20.hi,1.5929,1.5962,summaries/k21_classified_recheck.json
+k21.provinces.경상남도.OR20.OR,1.4728,1.4723,summaries/k21_classified_recheck.json
+k21.provinces.경상남도.OR20.lo,1.3964,1.3955,summaries/k21_classified_recheck.json
+k21.provinces.경상남도.OR20.hi,1.5534,1.5533,summaries/k21_classified_recheck.json
+k21.provinces.경상북도.OR20.OR,1.4996,1.5065,summaries/k21_classified_recheck.json
+k21.provinces.경상북도.OR20.lo,1.4518,1.4677,summaries/k21_classified_recheck.json
+k21.provinces.경상북도.OR20.hi,1.549,1.5464,summaries/k21_classified_recheck.json
+당선자 분자 회계: 두 후보 득표 합,32315333,32439161,summaries/k18_21_winner_k.json
+미분류 비율(%),5.04,5.02,summaries/k18_21_winner_k.json
+분류표 차이,77105,80412,summaries/k18_21_winner_k.json
+미분류표 차이,150532,152945,summaries/k18_21_winner_k.json
+전체 차이,227637,233357,summaries/k18_21_winner_k.json
+K=1일 때 차이,81193,84663,summaries/k18_21_winner_k.json
+K가 만든 차이,146444,148694,summaries/k18_21_winner_k.json

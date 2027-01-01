@@ -19,7 +19,7 @@ The K in the existing `summaries/k21_recount*.json` is out-of-district-early vot
 
 ## 2. Data and validation
 
-- Transcribed the tally-sheet PDFs for all 17 provinces. Of 18,847 precinct rows, 763 (residence, shipboard, overseas, misdelivered, etc.) were flagged for cross-check only and excluded from the analysis.
+- Transcribed the tally-sheet PDFs for all 17 provinces. Of 18,861 precinct rows, 777 (residence, shipboard, overseas, misdelivered, etc.) were flagged for cross-check only and excluded from the analysis.
 - Transcription method: 17,522 rows automatic, 527 manually verified, 34 completed arithmetically.
 - Three checks were run on every row:
   - Sum of the 5 candidates = total
@@ -51,7 +51,7 @@ Province OR ranges from Jeonnam 1.01, Jeonbuk 1.02 and Seoul 1.11 up to Gyeongna
 - The slope difference between the two elections is +0.010 (p = 0.40). The shape of the relationship is the same.
 - At R1 = 0.5 the 21st is +0.011 higher (p < 0.001). The 21st line is shifted slightly upward in parallel.
 - Both elections have a negative quadratic term (about −0.25) — curvature from proportions bounded between 0 and 1.
-- The residual distributions are the same across elections (KS p = 0.61). Only the 21st has a slightly longer left tail because of Gangnam-gu and Gunwi-gun (Shapiro p = 0.035). Excluding those two, normality is not rejected.
+- The residual distributions are the same across elections (KS p = 0.38). Only the 21st has a slightly longer left tail because of Gangnam-gu and Gunwi-gun (Shapiro p = 0.035). Excluding those two, normality is not rejected.
 - In both elections the districts below the fit line are Gangnam-gu, Seocho-gu (K ≈ 1), and Gunwi-gun (highest R1, ceiling effect).
 
 ![21st fit diagnostics](/analysis/k21_fit_diagnostics.png)
@@ -85,8 +85,9 @@ Province OR ranges from Jeonnam 1.01, Jeonbuk 1.02 and Seoul 1.11 up to Gyeongna
 | Osan, Gyeonggi | the classified column held the published final tally | restored as classified = final − recheck. The recheck column also disagreed with U_all by 950 votes, so reliability is low even after restoration |
 | Jecheon, Chungbuk | Y1 + L1 = total votes; both classified and recheck disagree with published values | excluded |
 
-- Other units with large gaps from published values are Yeongdeok-gun, Pohang Nam-gu, Gwangsan-gu, Dobong-gu, Yeongam-gun, Asan-si, Taean-gun, Cheongju Heungdeok-gu, and Chungju-si.
-- After correction, the 20th residual kurtosis drops from 2.33 to 0.38, matching the 21st shape. The slope (1.107) barely changes.
+- On 2027-01-01, 103 districts with gaps from published values were corrected from the original tally sheets, including Yeongdeok-gun, Pohang Nam-gu, Gwangsan-gu, Dobong-gu, Yeongam-gun, Asan-si, Taean-gun, Cheongju Heungdeok-gu, and Chungju-si. 233 of 249 districts now match the official result (`analysis/data_fix_2027_01/`).
+- Ulleung-gun counted every ballot by hand without a classifier in the 21st. Its 14 rows were added as excluded rows, so no 21st figure changes.
+- After correction, the 20th residual kurtosis drops from 2.33 to 0.37, matching the 21st shape. The slope (1.107) barely changes.
 - The low OR for Gunpo-si in the 21st is not a transcription error. A single out-of-district-early row accounts for 55% of Gunpo's recheck ballots — a Simpson's-paradox effect; stratified, the OR is 1.25.
 
 ## 8. With the winner (Lee Jae-myung) as the numerator
@@ -118,7 +119,7 @@ Putting the winner in the numerator as in the 18th–20th gives R1 = Lee Jae-myu
 ## Appendix: files
 
 - `summaries/k21_classified_recheck.json`: national/province/district metrics, regression, invalid ballots and age, correction log
-- `corrected_data/k21_precinct_classified_recheck.csv`: transcription of 18,847 precinct rows
-- `corrected_data/pe20res_corrected.csv`: corrected 20th data (Osan restored, Jecheon excluded as recommended, checks flagged)
+- `corrected_data/k21_precinct_classified_recheck.csv`: transcription of 18,861 precinct rows
+- `corrected_data/pe20res_corrected.csv`: corrected 20th data (Osan restored, Jecheon excluded as recommended, checks flagged, 공식대조 column = match with the official result)
 - `analysis/k21_classified_recheck/`: analysis scripts (Python, SAS)
 - `public/analysis/*.png`: 11 figures

@@ -9,12 +9,12 @@
       "OR": "(재확인 김/이) ÷ (분류 김/이)"
     },
     "numerator": "보수 후보(김문수, 20대는 윤석열)",
-    "rows_total": 18847,
+    "rows_total": 18861,
     "rows_used": 18084,
-    "rows_excluded": 763,
+    "rows_excluded": 777,
     "read_method": {
       "자동": 17522,
-      "제외": 763,
+      "제외": 777,
       "수동": 527,
       "산술보완": 34,
       "수동(심사부 정정값)": 1
@@ -38,12 +38,12 @@
       {
         "ko": "수작업 개표(분류기 미사용)",
         "en": "Manual counting (no ballot classifier used)",
-        "n": 478
+        "n": 491
       },
       {
         "ko": "잘못 투입·구분된 투표지",
         "en": "Mis-fed / mis-sorted ballots",
-        "n": 252
+        "n": 253
       },
       {
         "ko": "분류기 미사용 또는 판독 불가로 분석에서 제외",
@@ -56,8 +56,8 @@
         "n": 15
       }
     ],
-    "scope_note": "이 페이지의 합계는 투표지분류기를 사용한 개표단위만 포함하므로 공식 전국 총투표수와 다릅니다. 울릉군은 개표상황표 판독 자료가 없어 포함되지 않습니다.",
-    "scope_note_en": "Totals on this page cover only counting units that used a ballot classifier, so they differ from the official nationwide vote total. Ulleung-gun is not included because no tally-sheet transcription is available for it."
+    "scope_note": "이 페이지의 합계는 투표지분류기를 사용한 개표단위만 포함하므로 공식 전국 총투표수와 다릅니다. 울릉군은 투표지분류기를 쓰지 않고 모두 손으로 개표해 분류·재확인 값이 없으므로 포함되지 않습니다.",
+    "scope_note_en": "Totals on this page cover only counting units that used a ballot classifier, so they differ from the official nationwide vote total. Ulleung-gun is not included because all of its ballots were counted by hand without a ballot classifier, so it has no classified or recheck counts."
   },
   "candidates": [
     {
@@ -188,9 +188,9 @@
         "n": 801
       },
       "OR20": {
-        "OR": 0.9561,
-        "lo": 0.9171,
-        "hi": 0.9968,
+        "OR": 0.9518,
+        "lo": 0.9119,
+        "hi": 0.9935,
         "n": 22
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/jeonnam/index.html"
@@ -237,9 +237,9 @@
         "n": 565
       },
       "OR20": {
-        "OR": 1.0338,
-        "lo": 0.9756,
-        "hi": 1.0955,
+        "OR": 1.0232,
+        "lo": 0.9706,
+        "hi": 1.0786,
         "n": 15
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/jeonbuk/index.html"
@@ -286,9 +286,9 @@
         "n": 2259
       },
       "OR20": {
-        "OR": 1.0889,
-        "lo": 1.0391,
-        "hi": 1.141,
+        "OR": 1.0902,
+        "lo": 1.0403,
+        "hi": 1.1424,
         "n": 25
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/seoul/index.html"
@@ -335,9 +335,9 @@
         "n": 357
       },
       "OR20": {
-        "OR": 1.0603,
-        "lo": 0.9743,
-        "hi": 1.1538,
+        "OR": 1.0547,
+        "lo": 0.9719,
+        "hi": 1.1445,
         "n": 5
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/gwangju/index.html"
@@ -384,8 +384,8 @@
         "n": 3287
       },
       "OR20": {
-        "OR": 1.2728,
-        "lo": 1.225,
+        "OR": 1.2726,
+        "lo": 1.2245,
         "hi": 1.3225,
         "n": 42
       },
@@ -433,9 +433,9 @@
         "n": 733
       },
       "OR20": {
-        "OR": 1.2279,
-        "lo": 1.1418,
-        "hi": 1.3204,
+        "OR": 1.2299,
+        "lo": 1.1401,
+        "hi": 1.3269,
         "n": 10
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/incheon/index.html"
@@ -574,9 +574,9 @@
         "n": 753
       },
       "OR20": {
-        "OR": 1.4108,
-        "lo": 1.3381,
-        "hi": 1.4874,
+        "OR": 1.4137,
+        "lo": 1.3403,
+        "hi": 1.4912,
         "n": 17
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/chungnam/index.html"
@@ -623,9 +623,9 @@
         "n": 496
       },
       "OR20": {
-        "OR": 1.4125,
-        "lo": 1.3394,
-        "hi": 1.4897,
+        "OR": 1.4155,
+        "lo": 1.3415,
+        "hi": 1.4935,
         "n": 12
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/chungbuk/index.html"
@@ -672,9 +672,9 @@
         "n": 662
       },
       "OR20": {
-        "OR": 1.4745,
-        "lo": 1.3985,
-        "hi": 1.5547,
+        "OR": 1.4761,
+        "lo": 1.4005,
+        "hi": 1.5557,
         "n": 18
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/gangwon/index.html"
@@ -721,9 +721,9 @@
         "n": 661
       },
       "OR20": {
-        "OR": 1.3845,
-        "lo": 1.266,
-        "hi": 1.5142,
+        "OR": 1.3864,
+        "lo": 1.2699,
+        "hi": 1.5137,
         "n": 8
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/daegu/index.html"
@@ -770,9 +770,9 @@
         "n": 363
       },
       "OR20": {
-        "OR": 1.2812,
-        "lo": 1.0874,
-        "hi": 1.5095,
+        "OR": 1.2912,
+        "lo": 1.114,
+        "hi": 1.4966,
         "n": 5
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/daejeon/index.html"
@@ -819,9 +819,9 @@
         "n": 269
       },
       "OR20": {
-        "OR": 1.4025,
-        "lo": 1.2348,
-        "hi": 1.5929,
+        "OR": 1.4014,
+        "lo": 1.2303,
+        "hi": 1.5962,
         "n": 5
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/ulsan/index.html"
@@ -917,9 +917,9 @@
         "n": 922
       },
       "OR20": {
-        "OR": 1.4728,
-        "lo": 1.3964,
-        "hi": 1.5534,
+        "OR": 1.4723,
+        "lo": 1.3955,
+        "hi": 1.5533,
         "n": 22
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/gyeongnam/index.html"
@@ -966,9 +966,9 @@
         "n": 910
       },
       "OR20": {
-        "OR": 1.4996,
-        "lo": 1.4518,
-        "hi": 1.549,
+        "OR": 1.5065,
+        "lo": 1.4677,
+        "hi": 1.5464,
         "n": 24
       },
       "archive_url": "https://storage.googleapis.com/k21-tally-archive/gyeongbuk/index.html"
@@ -6020,19 +6020,19 @@
     "20대_보정_선형": {
       "n": 248,
       "params": {
-        "Intercept": -0.0021,
-        "R_1": 1.1072
+        "Intercept": -0.0023,
+        "R_1": 1.1073
       },
       "se": {
         "Intercept": 0.0047,
-        "R_1": 0.0087
+        "R_1": 0.0088
       },
       "r2": 0.9849,
       "mse": 0.000725,
       "resid_sd": 0.0269,
-      "skew": 0.078,
-      "kurt": 0.38,
-      "shapiro_p": 0.0266
+      "skew": 0.112,
+      "kurt": 0.372,
+      "shapiro_p": 0.0131
     },
     "21대_선형": {
       "n": 252,
@@ -6122,10 +6122,10 @@
       "shapiro_p": 0.0008
     },
     "20대21대_비교": {
-      "slope_diff": 0.0096,
-      "slope_p": 0.3989,
-      "level_diff_at_R1_0_5": 0.0108,
-      "level_p": 4.2e-05
+      "slope_diff": 0.0095,
+      "slope_p": 0.4025,
+      "level_diff_at_R1_0_5": 0.0109,
+      "level_p": 3.2e-05
     }
   },
   "invalid_and_age": {
@@ -6390,16 +6390,7 @@
     ],
     "flagged_units": [
       "오산시",
-      "제천시",
-      "영덕군",
-      "포항시남구",
-      "광산구",
-      "도봉구",
-      "영암군",
-      "아산시",
-      "태안군",
-      "청주시흥덕구",
-      "충주시"
+      "제천시"
     ]
   },
   "figures": [
